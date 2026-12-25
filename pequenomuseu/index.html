@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="facebook-domain-verification" content="gsi6o0wa1h3knyj9gpytlj2wx5e10p" />
+<title>Pequeno Museu · 100 obras-primas para colorir</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --creme:#fbf3e2; --marinho:#1e2f6b; --tinta:#1f2a44; --amarelo:#f6c431; --amarelo-esc:#d9a60f;
+    --vermelho:#e0403a; --verde:#2e7d4f; --cinza:#5b6378; --borda:#efe3c8; --preto:#141821;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:#2b2f3a;font-family:'Nunito',sans-serif;color:var(--tinta);line-height:1.45}
+  .pagina{max-width:480px;margin:0 auto;background:#fff;overflow:hidden}
+  img{max-width:100%;display:block}
+  h1,h2,h3{font-family:'Baloo 2',sans-serif;color:var(--marinho);line-height:1.12;margin:0}
+  section{padding:30px 18px}
+  .creme{background:var(--creme)}
+  .t2{font-size:27px;text-align:center}
+  .t2 em{font-style:normal;color:var(--vermelho)}
+  .sub{text-align:center;margin:10px 0 0;font-size:16px;color:var(--cinza)}
+  .ilustr{text-align:center;font-size:11px;color:#9aa0ad;margin-top:8px}
+
+  
+  .faixa{background:var(--preto);color:#fff;font-weight:800;font-size:13px;letter-spacing:.05em;white-space:nowrap;overflow:hidden}
+  .faixa div{display:inline-block;padding:9px 0;animation:corre 24s linear infinite}
+  .faixa span{padding:0 16px}
+  .faixa b{color:var(--amarelo)}
+  @keyframes corre{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .logo{text-align:center;font:800 34px 'Baloo 2',sans-serif;color:var(--marinho);padding:12px 0 4px}
+  .logo em{font-style:normal;color:var(--vermelho)}
+  .gancho{background:var(--tinta);color:#fff;text-align:center;font:800 19px/1.25 'Baloo 2',sans-serif;padding:14px 18px;text-transform:uppercase}
+
+  .heroi{padding:18px 18px 0}
+  .heroi img{border-radius:18px;width:100%;aspect-ratio:1/1;object-fit:cover}
+  .produto h1{font-size:29px;margin-top:16px}
+  .itens{list-style:none;padding:0;margin:14px 0 0}
+  .itens li{display:flex;gap:10px;padding:5px 0;font-size:16px}
+  .itens li span{width:24px;flex:none}
+  .preco{margin-top:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .preco b{font:800 42px 'Baloo 2';color:var(--marinho);line-height:1}
+  .preco .tag{background:var(--preto);color:var(--amarelo);font-weight:800;font-size:12px;padding:4px 9px;border-radius:6px;letter-spacing:.04em}
+  .depois{font-size:14px;font-weight:700;color:var(--cinza);margin-top:6px}
+  .depois s{color:#9aa0ad}
+  .botao{display:block;text-align:center;background:var(--amarelo);color:var(--tinta);text-decoration:none;font:800 21px 'Baloo 2';
+         padding:15px 12px;border-radius:40px;box-shadow:0 5px 0 var(--amarelo-esc);margin-top:14px}
+  .botao:active{transform:translateY(3px);box-shadow:0 2px 0 var(--amarelo-esc)}
+  .barra{height:8px;background:#f1e7d0;border-radius:8px;margin-top:14px;overflow:hidden}
+  .barra i{display:block;height:100%;width:22%;background:var(--vermelho);border-radius:8px}
+  .relogio{text-align:center;font-size:14px;font-weight:800;color:var(--vermelho);margin-top:8px}
+  .relogio b{font-variant-numeric:tabular-nums}
+  .pags{display:flex;justify-content:center;gap:6px;margin-top:12px;flex-wrap:wrap}
+  .pags span{border:1px solid #ddd;border-radius:6px;font-size:11px;font-weight:800;padding:3px 7px;color:#333}
+  .seguro{text-align:center;font-size:13px;color:var(--cinza);margin-top:10px}
+
+  
+  .esteira{overflow:hidden;margin:0 -18px;padding:6px 0 4px}
+  .esteira .trilho{display:flex;gap:12px;width:max-content;animation:esteira 60s linear infinite}
+  .esteira:hover .trilho,.esteira:active .trilho{animation-play-state:paused}
+  .esteira img{height:190px;width:auto;border-radius:10px;border:1px solid var(--borda);box-shadow:0 3px 10px rgba(0,0,0,.08)}
+  @keyframes esteira{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  
+  .carro{position:relative;margin:18px -18px 0}
+  .carro .vagao{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 18px 8px;scrollbar-width:none}
+  .carro .vagao::-webkit-scrollbar{display:none}
+  .carro .card{flex:none;width:84%;scroll-snap-align:center;background:#fff;border:1px solid var(--borda);border-radius:18px;overflow:hidden}
+  .carro .card img{width:100%;aspect-ratio:1/1;object-fit:cover}
+  .carro .card p{margin:0;padding:12px 14px 16px;font-size:15px;text-align:center}
+  .carro .card p b{display:block;font:800 18px 'Baloo 2';color:var(--marinho);margin-bottom:2px}
+  .seta{position:absolute;top:38%;width:36px;height:36px;border-radius:50%;border:0;background:rgba(30,47,107,.85);color:#fff;font-size:20px;cursor:pointer;z-index:2}
+  .seta.esq{left:8px} .seta.dir{right:8px}
+  .carro.foto .card{width:78%;border:0;background:none}
+  .carro.foto .card img{border-radius:18px;aspect-ratio:4/5}
+
+  .capa{border-radius:18px;margin-top:18px}
+  .icones{list-style:none;padding:0;margin:16px 0 0}
+  .icones li{display:flex;gap:10px;padding:6px 0;font-size:16px;align-items:flex-start}
+
+  .bonus{border:2px solid var(--borda);border-radius:18px;margin-top:18px;overflow:hidden;background:#fff}
+  .bonus img{width:100%;aspect-ratio:5/4;object-fit:cover}
+  .bonus .corpo{padding:14px 16px 18px}
+  .bonus .topo{display:flex;align-items:center;gap:8px}
+  .bonus .rot{background:var(--verde);color:#fff;font-weight:800;font-size:12px;padding:3px 9px;border-radius:6px}
+  .bonus .gratis{margin-left:auto;font-weight:800;color:var(--vermelho);font-size:13px}
+  .bonus h3{font-size:22px;margin-top:8px}
+  .bonus p{margin:8px 0 0;font-size:15px}
+  .bonus .lema{font-weight:800;color:var(--verde);margin-top:8px}
+  .bonus ul{margin:8px 0 0;padding-left:18px;font-size:15px}
+  .bonus ul li{margin:3px 0}
+
+  .caixa-tudo{background:#fff;border:3px solid var(--marinho);border-radius:18px;padding:18px}
+  .caixa-tudo h3{text-align:center;font-size:24px}
+  .caixa-tudo .entrega{text-align:center;font-size:12px;font-weight:800;color:var(--verde);letter-spacing:.06em;margin-top:4px}
+  .caixa-tudo .pacote{border-radius:12px;margin-top:12px}
+  .caixa-tudo ul{list-style:none;padding:0;margin:12px 0 0}
+  .caixa-tudo li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #eee;font-size:15px}
+  .caixa-tudo li span:last-child{margin-left:auto;font-weight:800;color:var(--verde);white-space:nowrap}
+  .caixa-tudo .total{text-align:center;margin-top:14px}
+  .caixa-tudo .total b{font:800 46px 'Baloo 2';color:var(--marinho);display:block;line-height:1.05}
+  .caixa-tudo .total small{font-size:13px;color:var(--cinza);font-weight:700}
+  .economia{display:inline-block;margin-top:8px;background:#fde8e7;color:var(--vermelho);font-weight:800;font-size:14px;padding:5px 12px;border-radius:8px}
+
+  
+  #avaliacoes[hidden]{display:none}
+  .nota{display:flex;align-items:center;gap:10px;margin-top:10px}
+  .nota b{font:800 44px 'Baloo 2';color:var(--marinho)}
+  .estrelas{color:#f2b01e;letter-spacing:1px}
+  .barras{margin-top:12px}
+  .barras div{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--cinza);margin:5px 0}
+  .barras i{flex:1;height:8px;background:#f1e7d0;border-radius:8px;overflow:hidden}
+  .barras i u{display:block;height:100%;background:#f2b01e}
+  .fotos-cli{display:flex;gap:8px;margin-top:10px;overflow-x:auto}
+  .fotos-cli img{width:64px;height:64px;object-fit:cover;border-radius:10px;flex:none}
+  .avs{display:grid;gap:12px;margin-top:16px}
+  .av{border:1px solid var(--borda);border-radius:14px;overflow:hidden;background:#fff}
+  .av img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .av div{padding:12px 14px}
+  .av h4{margin:0;font-size:15px}
+  .av p{margin:6px 0 0;font-size:14px;color:var(--cinza)}
+
+  details{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:12px 14px;margin-top:10px}
+  summary{font-weight:800;cursor:pointer;font-size:16px}
+  details p{margin:8px 0 0;font-size:15px}
+  footer{background:var(--tinta);color:#c9cfdc;font-size:12px;padding:22px 18px 90px;text-align:center}
+  footer b{color:#fff}
+  footer a{color:#c9cfdc}
+  .fixo{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;width:calc(min(480px,100%) - 36px);z-index:5;margin:0;transition:opacity .3s}
+  .fixo.some{opacity:0;pointer-events:none}
+
+  .poster{padding:8px 14px 0}
+  .poster img{border-radius:14px;width:100%;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+  .produto h1.h1n{font-size:22px;text-align:center;margin-top:10px}
+  .linha-pdf{text-align:center;font-weight:800;color:var(--marinho);font-size:14px;margin-top:6px}
+  .selos{display:flex;justify-content:center;gap:8px;margin-top:10px}
+  .selos span{font:800 14px 'Baloo 2';padding:4px 12px;border-radius:30px}
+  .selos .am{background:var(--amarelo);color:var(--marinho)}
+  .selos .vm{background:var(--vermelho);color:#fff}
+  .quatro{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+  .quatro div{background:var(--creme);border:1px solid var(--borda);border-radius:14px;padding:10px 10px 12px;text-align:center}
+  .quatro i{font-style:normal;font-size:26px;display:block}
+  .quatro b{display:block;font:800 16px/1.15 'Baloo 2';color:var(--marinho);margin-top:2px}
+  .quatro small{display:block;font-size:12.5px;color:var(--cinza);margin-top:3px;line-height:1.3}
+  .legenda{text-align:center;font-size:14px;color:var(--cinza);margin-top:8px}
+  .mosaico{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-top:14px}
+  .mosaico img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:5px;border:1px solid var(--borda)}
+  details.todas{border:0;padding:0;background:none;margin-top:6px}
+  details.todas summary{list-style:none;text-align:center;color:var(--marinho);text-decoration:underline;font-size:15px;padding:8px}
+  details.todas summary::-webkit-details-marker{display:none}
+
+  .caixa-tudo li.anc{align-items:center}
+  .caixa-tudo li.anc .nome{flex:1;margin:0;color:inherit;font-weight:700}
+  .caixa-tudo li.anc .nome small{display:block;font-weight:600;color:var(--cinza);font-size:12.5px;margin-top:1px}
+  .caixa-tudo li.anc .val{margin-left:auto;text-align:right;white-space:nowrap;line-height:1.15}
+  .caixa-tudo li.anc .val s{display:block;color:#9aa0ad;font-weight:700;font-size:14px}
+  .caixa-tudo li.anc .val em{font-style:normal;font-weight:800;font-size:12px;letter-spacing:.05em;color:var(--vermelho)}
+  .caixa-tudo li.anc .val em.inc{color:var(--verde)}
+  .vtotal{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-weight:800;font-size:14px;letter-spacing:.06em;color:var(--cinza)}
+  .vtotal s{font:800 24px 'Baloo 2';color:#9aa0ad}
+  .hoje{border:2px dashed var(--amarelo-esc);border-radius:14px;padding:12px;margin-top:12px;text-align:center;background:#fffaf0}
+  .hoje small{display:block;font-weight:800;font-size:12.5px;letter-spacing:.08em;color:var(--cinza)}
+  .hoje .de{font-size:15px;color:var(--cinza);margin-top:4px}
+  .hoje .de s{color:#9aa0ad}
+  .hoje b{font:800 52px 'Baloo 2';color:var(--marinho);display:block;line-height:1}
+
+  .bonus .gratis.g2{color:var(--verde);font-size:14px}
+  .bonus .gratis.g2 s{color:#9aa0ad;font-weight:700;margin-right:4px}
+  .caixa-tudo li.anc .val em{color:var(--verde)}
+
+  .sobre{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:12px;letter-spacing:.22em;color:var(--amarelo-esc)}
+  .sobre::before,.sobre::after{content:"";width:26px;height:1px;background:var(--amarelo-esc)}
+  .t2.cab-of{font-size:32px;margin-top:10px;line-height:1.1}
+  .t2.cab-of em{display:block;color:#a8740c}
+  
+  #oferta .economia{background:#e3f4e8;color:var(--verde)}
+  #oferta .relogio{color:var(--marinho)}
+
+  .produto .preco b{color:#1f8a4c}
+  .hoje b{color:#1f8a4c}
+
+  .fixo.barra-fixa{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(480px,100%);margin:0;
+    background:#141821;padding:7px 12px 10px;z-index:6;box-shadow:0 -4px 14px rgba(0,0,0,.25);border-radius:0;text-align:left}
+  .barra-fixa .l1{color:#e9e3d3;font-size:12.5px;text-align:center;margin-bottom:6px}
+  .barra-fixa .l1 b{color:var(--amarelo)}
+  .barra-fixa .l2{display:flex;align-items:center;gap:12px}
+  .barra-fixa .pr{line-height:1.05;white-space:nowrap}
+  .barra-fixa .pr s{display:block;color:#9aa0ad;font-size:13px;font-weight:700}
+  .barra-fixa .pr b{color:#4fd67f;font:800 26px 'Baloo 2'}
+  .barra-fixa a{flex:1;display:block;text-align:center;background:#1fa64a;color:#fff;text-decoration:none;
+    font:800 15.5px 'Nunito';letter-spacing:.03em;padding:13px 8px;border-radius:6px}
+  #oferta .botao, .pagina a.botao:not(.fixo){background:#1fa64a;color:#fff;box-shadow:0 5px 0 #157a35}
+
+  
+  .faixa{background:var(--verde)}
+  .preco .tag{background:var(--vermelho);color:#fff}
+  .selo-natal{text-align:center;margin:0 0 -6px}
+  .selo-natal span{display:inline-block;background:#fdecea;border:2px solid var(--vermelho);color:var(--vermelho);font-weight:800;font-size:13px;padding:5px 12px;border-radius:30px}
+  .passos{display:grid;gap:12px;margin-top:6px}
+  .passo{display:flex;gap:14px;align-items:center;background:#fff;border:2px solid var(--borda);border-radius:16px;padding:14px}
+  .passo .n{flex:none;width:58px;height:58px;border-radius:14px;background:#fff3c4;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:26px;line-height:1}
+  .passo .n small{font-size:10px;font-weight:800;color:var(--marinho);letter-spacing:.06em;margin-top:3px}
+  .passo b{display:block;font:800 19px/1.1 'Baloo 2',sans-serif;color:var(--marinho)}
+  .passo p{margin:3px 0 0;font-size:14px;color:var(--cinza)}
+  .presente{background:#fff;border:2px dashed var(--vermelho);border-radius:18px;padding:16px 16px 6px;margin-top:6px}
+  .presente ol{margin:8px 0 0;padding-left:20px}
+  .presente li{margin-bottom:8px;font-size:15px}
+  .aviso-digital{font-size:13px;color:var(--cinza);text-align:center;margin-top:10px;line-height:1.35}
+
+  
+  .esteira .trilho img{cursor:zoom-in}
+  .dica-zoom{text-align:center;font-size:13px;color:var(--cinza);font-weight:700;margin:-6px 0 8px}
+  html.zoom-on,html.zoom-on body{overflow:hidden}
+  html.zoom-on .esteira .trilho{animation-play-state:paused}
+  .zoom{position:fixed;inset:0;z-index:300;background:rgba(20,24,40,.92);display:none;overflow-y:auto;padding:14px 12px 18px}
+  .zoom .zc{margin:auto;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:100%}
+  .zoom.on{display:flex}
+  .zoom .quadro{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px}
+  .zoom img{display:block;max-width:100%;max-height:calc(100vh - 230px);max-height:calc(100dvh - 230px);border-radius:10px;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+  .zoom .arraste{display:none;color:#e8ecff;font-size:14px;font-weight:700;margin-top:-4px}
+  
+  @media (orientation:portrait) and (max-width:700px){
+    .zoom img{height:min(calc((200vw - 48px) * .7064), calc(100vh - 250px));height:min(calc((200vw - 48px) * .7064), calc(100dvh - 250px));width:auto;max-width:none;max-height:none}
+    .zoom .arraste{display:block}
+  }
+  .zoom .nome{color:#fff;font:800 20px/1.15 'Baloo 2',sans-serif;text-align:center}
+  .zoom .botao-zoom{width:min(420px,100%);background:#1fa64a;color:#fff;box-shadow:0 5px 0 #157a35;font-size:19px;margin:4px 0 2px}
+  .zoom .fechar{background:#fff;color:var(--marinho);border:0;border-radius:30px;padding:12px 26px;font:800 17px/1 'Nunito',sans-serif;cursor:pointer}
+  
+  .faixa.relogio-topo{text-align:center;padding:9px 8px;white-space:normal;font-size:13.5px}
+  .faixa.relogio-topo .conta-h{color:var(--amarelo);font-size:16px;font-variant-numeric:tabular-nums;letter-spacing:.05em;margin-left:4px}
+  .kit{border:3px solid var(--marinho);border-radius:18px;overflow:hidden;background:#fff;margin-top:16px}
+  .kit img{width:100%;aspect-ratio:1/1;object-fit:cover}
+  .kit .corpo{padding:14px 16px 18px}
+  .kit .topo{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .kit .rot{background:var(--marinho);color:#fff;font-weight:800;font-size:12px;padding:3px 9px;border-radius:6px;letter-spacing:.04em}
+  .kit .val{margin-left:auto;font-weight:800;color:var(--marinho);font-size:15px}
+  .kit h3{font-size:22px;margin-top:8px}
+  .kit p{margin:8px 0 0;font-size:15px}
+  .kit ul{margin:8px 0 0;padding-left:18px;font-size:15px}
+  .kit ul li{margin:3px 0}
+  .kit .como{background:var(--creme);border-radius:10px;padding:10px 12px;margin-top:12px;font-size:14px}
+  
+  .faixa.relogio-topo{padding:7px 8px;font-size:12.5px}
+  .faixa.relogio-topo .conta-h{font-size:15px}
+  .logo{font-size:27px;padding:6px 0 0}
+  .poster{padding:4px 34px 0}
+  .poster img{border-radius:12px}
+  .produto h1.h1n{font-size:20px;margin-top:8px}
+  .linha-pdf{font-size:13.5px;margin-top:4px}
+  .produto .preco{margin-top:6px!important;gap:8px}
+  .produto .preco b{font-size:34px}
+  .produto .preco .tag{font-size:11px;padding:4px 8px}
+  .produto .depois{font-size:13px;margin-top:3px}
+  .produto > a.botao{font-size:18px;padding:12px 10px;margin-top:10px}
+  
+  .topo-b .logo{font-size:22px;padding:5px 0 0;letter-spacing:.01em}
+  .topo-b .produto h1.h1-topo{font-size:21px;line-height:1.22;margin:10px auto 0;max-width:420px;color:var(--marinho)}
+  
+  @media (max-height:620px){
+    .logo{font-size:24px;padding:4px 0 0}
+    .poster{padding:2px 62px 0}
+    .produto h1.h1n{font-size:18px;margin-top:6px}
+    .linha-pdf{font-size:13px;margin-top:3px}
+    .topo-b .logo{font-size:20px}
+    .topo-b .produto h1.h1-topo{font-size:18.5px}
+    .produto .preco b{font-size:30px}
+    .produto > a.botao{font-size:17px;padding:11px 10px;margin-top:8px}
+  }
+  
+  .tres{margin:12px auto 0;max-width:440px;background:#fff8e6;border:1.5px solid #f0d9a0;border-radius:12px;padding:10px 14px 8px;text-align:left;font-size:15.5px;line-height:1.35;color:var(--tinta)}
+  .tres div{display:flex;gap:8px;align-items:flex-start;margin:4px 0}
+  .tres div i{font-style:normal;flex:0 0 auto}
+  .tres a.ver100{display:block;text-align:center;margin-top:8px;padding:6px 0 2px;border-top:1px dashed #e6cf95;font-weight:800;color:var(--marinho);text-decoration:underline;font-size:15.5px}
+  
+  .topo-b .produto .tres{margin:8px auto 0;padding:6px 12px;font-size:14.5px;line-height:1.25}
+  .topo-b .produto .tres div{margin:2px 0}
+  .topo-b .produto a.ver100-solto{display:block;text-align:center;margin:8px auto 0;font-weight:800;color:var(--marinho);text-decoration:underline;font-size:15px}
+  .topo-b .produto .preco{margin-top:6px!important}
+  @media (max-width:380px){
+    .topo-b .produto h1.h1-topo{font-size:18.5px}
+    .topo-b .produto .tres{font-size:13.5px;padding:5px 10px}
+    .topo-b .produto > a.botao{font-size:16px;padding:11px 6px}
+  }
+  @media (max-height:620px){
+    .topo-b .produto .tres{font-size:13.5px;margin-top:6px}
+    .topo-b .produto .tres div{margin:1px 0}
+  }
+  
+  html:not(.topo-b) .so-b{display:none!important}
+  .topo-b .so-a{display:none!important}
+  
+  .depos{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+  .depos img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 18px rgba(31,42,68,.18)}
+  .depos img:nth-child(odd){transform:rotate(-.6deg)} .depos img:nth-child(even){transform:rotate(.6deg)}
+  .depo-fonte{text-align:center;font-size:12px;color:#9aa0ad;margin-top:10px}
+  
+  .depo-destaque{background:var(--creme);border:2px solid var(--amarelo);border-radius:18px;padding:16px 16px 14px;margin-top:16px;box-shadow:0 6px 18px rgba(31,42,68,.12)}
+  .depo-destaque .frase{font-weight:800;font-size:19px;line-height:1.3;text-align:center;margin:6px 0 12px}
+  .depo-destaque img{display:block;width:100%;height:auto;border-radius:12px}
+  .depo-destaque .texto{font-size:15px;line-height:1.5;margin:12px 0 8px}
+  .depo-destaque .texto p{margin:0 0 10px} .depo-destaque .texto p:last-child{margin-bottom:0}
+  
+  .v-anna{position:relative;border-radius:12px;overflow:hidden;background:#c8171a;aspect-ratio:540/672;cursor:pointer;-webkit-touch-callout:none}
+  .v-anna video,.depo-destaque .v-anna img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0;display:block}
+  .v-anna button{position:absolute;left:50%;top:12px;transform:translateX(-50%);border:0;border-radius:30px;background:rgba(20,24,40,.86);color:#fff;font:800 15px/1 'Nunito',sans-serif;padding:11px 16px;white-space:nowrap;cursor:pointer}
+  .depo-destaque .quem{font-weight:700;font-size:14px;color:var(--marinho)}
+  .depo-destaque .quem small{display:block;font-weight:400;font-size:12px;color:#9aa0ad}
+.obra-card{background:#fff;border:1.5px solid var(--borda);border-radius:14px;padding:12px 12px 8px;margin-top:14px;text-align:center}
+.obra-card h3{margin:0;font-size:17px}.obra-card small{color:var(--cinza)}
+.obra-par{display:grid;grid-template-columns:1fr 18px 1fr;align-items:center;gap:2px;margin-top:8px}
+.obra-par img{width:100%;aspect-ratio:3/4;object-fit:cover;border:2px solid #222;border-radius:10px}
+.obra-par .seta{color:#888;font-weight:800}
+.obra-rot{display:grid;grid-template-columns:1fr 18px 1fr;font-size:12px;font-weight:700;color:var(--cinza);margin-top:4px}
+.obra-rot b{color:var(--verde)}
+.bonus-tit{color:var(--vermelho);text-align:center}
+.bonus-grande{background:#fff;border:1.5px solid var(--borda);border-radius:14px;overflow:hidden;text-align:center;margin-top:14px}
+.bonus-grande img,.bn img{width:100%;object-fit:cover;display:block}
+.bonus-grande img{aspect-ratio:16/10}.bonus-grande .tx,.bn .tx{padding:10px}
+.bn{background:#fff;border:1.5px solid var(--borda);border-radius:12px;overflow:hidden;text-align:center}
+.bn img{aspect-ratio:4/3}.bn h3{font-size:15px;margin:2px 0}.bn p{font-size:12.5px;margin:2px 0;color:var(--cinza)}
+.nb{color:var(--vermelho);font-weight:800;font-size:12px}.val s{color:#9aa0ad}.val b{color:var(--verde)}
+.soma7{text-align:center;font-weight:800;margin-top:16px}.soma7 s{color:#9aa0ad}
+.grade7{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:12px;margin-top:16px}.grade7 .bn{min-width:0}.grade7 .bn img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+.vip{background:#fff8e6;border:1.5px solid #f0d9a0;border-radius:14px;padding:12px;margin-top:12px;text-align:left}
+.vip h4{margin:0 0 4px;color:var(--marinho)}.vip .grade{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.vip .item{background:#fff;border:1px solid var(--borda);border-radius:10px;overflow:hidden;font-size:12.5px}
+.vip .item img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.vip .item div{padding:8px}
+.vip .inc{color:var(--verde);font-weight:800}.vip s{color:#9aa0ad}
+</style>
+
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+var pmx;try{pmx=localStorage.getItem('pm_xid');if(!pmx){pmx=(Date.now().toString(36)+Math.random().toString(36).slice(2,10));localStorage.setItem('pm_xid',pmx)}}catch(e){}fbq('init','1838795117161838',pmx?{external_id:pmx}:{});fbq('track','PageView');
+</script>
+
+<script>
+(function(){try{
+var AB_INICIO=Date.UTC(2026,11,15,3,0,0);
+var ss={};try{ss=sessionStorage}catch(e){}
+var q=new URLSearchParams(location.search);
+var sid;try{sid=ss.pm_sid}catch(e){}
+if(!sid||!/^[a-z0-9]{8,24}$/.test(sid)){sid=(Date.now().toString(36)+Math.random().toString(36).slice(2,10)).slice(0,20);try{ss.pm_sid=sid}catch(e){}}
+var forca=q.get('ab');var g=null;
+if((forca==='A'||forca==='B')&&q.get('teste')==='1')g=forca;
+
+window.__abDobra=g;
+if(g==='B')document.documentElement.classList.add('ab-b','ab-b-antes');
+}catch(e){}})();
+</script>
+
+<script>
+(function(){try{
+var AB_TOPO_INICIO=Date.UTC(2099,0,1); 
+var ss={};try{ss=sessionStorage}catch(e){}
+var q=new URLSearchParams(location.search);
+var sid;try{sid=ss.pm_sid}catch(e){}
+if(!sid||!/^[a-z0-9]{8,24}$/.test(sid)){sid=(Date.now().toString(36)+Math.random().toString(36).slice(2,10)).slice(0,20);try{ss.pm_sid=sid}catch(e){}}
+var forca=q.get('topo');var g=null;
+if((forca==='A'||forca==='B')&&q.get('teste')==='1')g=forca;
+else if(Date.now()>=AB_TOPO_INICIO){var n=0;for(var i=0;i<sid.length;i++)n=(n*41+sid.charCodeAt(i))%999979;g=(n%2)?'B':'A'}
+window.__abTopo=g;
+if(g==='B')document.documentElement.classList.add('topo-b'); 
+}catch(e){}})();
+</script>
+
+<script>
+(function(){try{
+var ss={};try{ss=sessionStorage}catch(e){}
+var q=new URLSearchParams(location.search);
+var sid;try{sid=ss.pm_sid}catch(e){}
+if(!sid||!/^[a-z0-9]{8,24}$/.test(sid)){sid=(Date.now().toString(36)+Math.random().toString(36).slice(2,10)).slice(0,20);try{ss.pm_sid=sid}catch(e){}}
+var g=(q.get('rola')==='A'&&q.get('teste')==='1')?'A':'B'; 
+window.__abRola=g;
+if(g==='B')document.documentElement.classList.add('rola-b');
+}catch(e){}})();
+</script>
+<style>
+
+.rolar-aviso,.seta-rolar{display:none}
+.rola-b .rolar-aviso{display:block;margin:14px auto 0;text-align:center;font:800 15px 'Nunito',sans-serif;color:#7a4b00;background:#ffe9a8;border-radius:999px;padding:9px 16px;width:fit-content;max-width:100%}
+.rola-b .seta-rolar{display:block;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:6;background:#1f2430;color:#fff;font:800 15px 'Nunito',sans-serif;
+  border-radius:999px;padding:11px 20px;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .3s}
+.rola-b .seta-rolar.on{opacity:1;pointer-events:auto;animation:pulo 1.2s ease-in-out infinite}
+@keyframes pulo{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-7px)}}
+.rola-b .fixo.barra-fixa.fora{opacity:0;pointer-events:none}
+.rola-b .caixa-tudo a.botao{animation:pulsa 1.5s ease-in-out infinite} 
+@keyframes pulsa{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(46,160,67,.55)}50%{transform:scale(1.05);box-shadow:0 0 0 12px rgba(46,160,67,0)}}
+</style>
+<style>
+.ab-b .pagina section.produto a.botao{display:none}
+.ab-b-antes .fixo.barra-fixa{opacity:0;pointer-events:none}
+</style>
+<style id="css-pag-b" media="not all">.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+
+.arte{margin:0;padding-top:14px;line-height:0;background:#fdf8f1}
+.arte{text-align:center}.arte img{display:block;width:auto;max-width:100%;height:auto;max-height:max(250px,calc(100vh - 291px));max-height:max(250px,calc(100svh - 291px));margin:0 auto}
+
+
+.ver100-novo{display:block;text-align:center;margin:12px auto 2px;font-weight:800;color:var(--marinho);text-decoration:underline;font-size:15px}
+.dentro .t2{margin-bottom:0}
+.dentro{overflow:hidden}
+.folhas{margin:14px -18px 0;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;padding:0 0 12px}
+.folhas .fita{display:flex;width:max-content;will-change:transform}
+.folhas .folha{flex:none;width:min(76vw,310px);margin-right:12px;position:relative;overflow:hidden;aspect-ratio:530/745;background:#fff;border-radius:10px;box-shadow:0 4px 12px rgba(30,47,107,.16)}
+.folhas .folha img{position:absolute;width:207.55%;max-width:none;height:auto;aspect-ratio:1100/777;top:-2.15%;left:-.75%;display:block;cursor:zoom-in}
+.folhas .folha.his img{left:-101.3%}
+.dentro .legenda{margin-top:8px}
+.dentro .dica-zoom{margin:6px 0 0}
+.prop{display:none}
+[data-p="1"] .p1,[data-p="2"] .p2,[data-p="3"] .p3{display:block}
+#as100 figure{margin:0}
+#as100 .prop img{cursor:zoom-in}
+.g2c{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;margin-top:16px}
+.g2c[hidden]{display:none}
+.g2c figcaption,.par figcaption{text-align:center;line-height:1.2;margin-top:8px;font-size:15px;color:var(--marinho)}
+#as100 figcaption b{display:block;font-weight:800}
+#as100 figcaption small{display:block;font-size:13px;color:var(--cinza);margin-top:2px}
+.meio,.canto{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--borda);box-shadow:0 3px 10px rgba(30,47,107,.12)}
+.meio img,.canto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.meio .cor{clip-path:polygon(0 0,100% 0,0 100%)}
+.canto .mini{inset:auto 6px 6px auto;width:40%;height:auto;aspect-ratio:3/4;border:3px solid #fff;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.28)}
+.par{background:#fff;border:1px solid var(--borda);border-radius:16px;padding:12px 10px;margin-top:14px!important}
+.par figcaption{margin:0 0 10px;font-size:17px}
+.dupla{display:grid;grid-template-columns:1fr 20px 1fr;gap:4px;align-items:center}
+.dupla img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;border:1px solid var(--borda);display:block}
+.dupla i{font-style:normal;color:var(--marinho);font-size:18px;text-align:center}
+.dupla span{display:block;text-align:center;font-weight:800;font-size:14px;margin-top:6px;color:var(--cinza)}
+.dupla .ok{color:var(--verde)}
+.abas{display:grid;grid-template-columns:repeat(4,auto);gap:6px;margin-top:14px}
+.abas button{font:800 14px Nunito,sans-serif;padding:11px 4px;border-radius:99px;border:2px solid var(--marinho);background:#fff;color:var(--marinho);cursor:pointer;white-space:nowrap}
+.abas button[aria-selected=true]{background:var(--marinho);color:#fff}
+.g3c{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 8px;margin-top:12px}
+.g3c img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;border:1px solid var(--borda);background:#fff;display:block}
+.g3c figcaption{font-size:12.5px;line-height:1.2;text-align:center;margin-top:5px;color:var(--marinho)}
+.t100{margin-top:18px}
+
+details.t100[open] .m100{position:fixed;inset:0;z-index:250;background:rgba(20,24,40,.6);display:flex;align-items:flex-end;justify-content:center}
+.m100-caixa{background:var(--creme);width:100%;max-width:520px;height:92vh;height:92dvh;border-radius:16px 16px 0 0;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 -8px 30px rgba(0,0,0,.3)}
+.m100-topo{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid var(--borda);color:var(--marinho);font-size:17px}
+.m100-x{border:0;background:var(--marinho);color:#fff;width:36px;height:36px;border-radius:50%;font-size:18px;line-height:1;cursor:pointer;flex:none}
+.m100-corpo{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:0 12px 16px}
+.m100-pe{padding:10px 12px 14px;border-top:1px solid var(--borda);background:var(--creme)}
+button.m100-comprar{display:block;width:100%;border:0;cursor:pointer;font-family:inherit;margin:0}
+html.m100-on,html.m100-on body{overflow:hidden}
+@media(min-width:700px){details.t100[open] .m100{align-items:center}.m100-caixa{border-radius:16px;height:86vh;height:86dvh}}
+.grade7{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.bn{background:#fff;border:2px solid var(--borda);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-align:center}
+.grade7 .bn{grid-column:auto}
+.bn img{width:100%;aspect-ratio:5/4;object-fit:cover;display:block}
+.grade7 .bn img{aspect-ratio:5/4}
+.bn .tx{flex:1;display:flex;flex-direction:column;padding:9px 8px 11px}
+.bn .nb{font-size:13px;font-weight:800;color:var(--verde)}
+.bn h3{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:17.5px;line-height:1.1;color:var(--marinho);margin:2px 0 0;text-wrap:balance}
+.grade7 .bn h3{font-size:17.5px}
+.bn p{font-size:13.5px;line-height:1.3;margin:4px 0 8px;color:var(--cinza);text-wrap:balance}
+.bn .val{margin-top:auto;font-size:14px}
+.bn .val s,.soma7 s{color:var(--cinza)}
+.bn .val b,.soma7 b{color:var(--verde)}
+.soma7{text-align:center;font-size:17px;font-weight:700;margin:14px 0 0}
+
+
+.arte + .produto,.arte ~ .produto{background:linear-gradient(#fef8ea,#fff 110px)}
+@media(max-width:480px){.produto > a.botao{font-size:clamp(14.5px,4.5vw,18px);padding-left:4px;padding-right:4px;white-space:nowrap}}
+.arte ~ .produto{display:flow-root}
+</style>
+<script>
+(function(){try{var AB_PAGINA_INICIO=Date.UTC(2099,0,1);
+var ss={};try{ss=sessionStorage}catch(e){} var q=new URLSearchParams(location.search); var sid;try{sid=ss.pm_sid}catch(e){}
+if(!sid||!/^[a-z0-9]{8,24}$/.test(sid)){sid=(Date.now().toString(36)+Math.random().toString(36).slice(2,10)).slice(0,20);try{ss.pm_sid=sid}catch(e){}}
+var forca=q.get('pag');var g=null;
+if((forca==='A'||forca==='B')&&q.get('teste')==='1')g=forca;
+else if(Date.now()>=AB_PAGINA_INICIO){var n=0;for(var i=0;i<sid.length;i++)n=(n*47+sid.charCodeAt(i))%999953;g=(n%2)?'B':'A'}
+window.__abPagina=g;
+if(g==='B'){var h=document.documentElement;h.classList.add('pag-b');h.setAttribute('data-p','2');document.getElementById('css-pag-b').media='all'}
+}catch(e){}})();</script>
+<style id="trava-salvar">
+
+img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+
+#todas img,.zoom img{pointer-events:none}
+@media print{img{visibility:hidden}}
+</style>
+<style>
+.plano-basico{background:#fff;border:2px solid var(--borda);border-radius:18px;padding:18px;margin-top:16px;text-align:center}
+.plano-basico h3{font-size:22px}.plano-basico ul{list-style:none;padding:0;margin:12px 0;text-align:left;font-size:15px}.plano-basico li{padding:4px 0}
+.plano-preco{display:block;font:800 46px 'Baloo 2';color:#1f8a4c;line-height:1.1}
+.abre-roleta{display:block;width:100%;border:2px solid var(--marinho);background:#fff;color:var(--marinho);border-radius:40px;padding:13px;font:800 19px 'Baloo 2';cursor:pointer}
+.selo-melhor{display:block;width:fit-content;margin:18px auto -28px;position:relative;background:var(--vermelho);color:#fff;font-weight:800;font-size:12px;padding:5px 14px;border-radius:30px}
+#rl{position:fixed;inset:0;z-index:400;background:rgba(20,24,40,.85);display:none;overflow-y:auto;padding:14px}
+#rl.on{display:flex}
+#rl-jan{position:relative;margin:auto;width:100%;max-width:420px;background:var(--creme);border:4px solid var(--amarelo);border-radius:24px;padding:24px 18px 18px;text-align:center}
+#rl-jan h3{font-size:24px;margin-top:10px}#rl-jan p{font-size:14px;margin:8px 0 14px}
+#rl .rl-x{position:absolute;right:8px;top:8px;width:32px;height:32px;border:0;border-radius:50%;background:var(--marinho);color:#fff;cursor:pointer}
+#rl .rl-k{display:inline-block;background:var(--vermelho);color:#fff;font-weight:800;font-size:11px;padding:5px 12px;border-radius:30px;margin-top:8px}
+.rl-roda{position:relative;width:260px;height:260px;margin:0 auto 18px}
+.rl-roda canvas{width:100%;height:100%;border-radius:50%;border:5px solid var(--marinho)}
+.rl-roda i{position:absolute;left:50%;top:-10px;transform:translateX(-50%);border:16px solid transparent;border-top:30px solid var(--amarelo);filter:drop-shadow(0 2px 1px var(--marinho));z-index:2}
+.rl-roda button{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;border:4px solid #fff;background:var(--amarelo);color:var(--marinho);font:800 13px 'Baloo 2';cursor:pointer}
+.rl-cta{display:block;width:100%;border:0;border-radius:40px;background:#1fa64a;box-shadow:0 5px 0 #157a35;color:#fff;font:800 18px 'Baloo 2';padding:14px 10px;cursor:pointer;text-decoration:none}
+#rl .rl-nao{display:inline-block;margin-top:14px;font-size:13px;color:var(--cinza)}
+#rl [hidden]{display:none}
+</style>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1838795117161838&ev=PageView&noscript=1" alt=""></noscript>
+<div class="pagina">
+
+  
+  <div class="faixa relogio-topo">⏳ CONDIÇÃO ESPECIAL TERMINA EM <b class="conta-h">--:--:--</b></div>
+
+  
+<div class="pag-a" style="display:contents">
+  <div class="logo">Pequeno <em>Museu</em></div>
+</div><template class="pag-b">  <h1 class="so-leitor">Seu filho pinta pelos números e descobre a história de cada quadro: 100 obras-primas para colorir e imprimir</h1>
+  <div class="arte"><img src="img/pb/topo-r5.webp" width="750" height="937" fetchpriority="high" alt="Seu filho pinta pelos números e descobre a história de cada quadro. 100 obras-primas para colorir e imprimir"></div></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+
+  
+  
+<div class="pag-a" style="display:contents">
+  <div class="poster"><img src="img/poster-topo.jpg?v=3" alt="100 obras-primas: fichas para colorir e imprimir"></div>
+</div><template class="pag-b"></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+
+  
+  <section class="produto" style="padding-top:0">
+    
+    
+<div class="pag-a" style="display:contents">
+    <h1 class="h1n so-a">100 obras-primas para colorir e imprimir</h1>
+</div><template class="pag-b"></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+<div class="pag-a" style="display:contents">
+    <div class="linha-pdf so-a">Seu filho pinta pelos números e descobre a história de cada quadro.</div>
+</div><template class="pag-b"></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+<div class="pag-a" style="display:contents">
+    <h1 class="h1n h1-topo so-b">Seu filho pinta pelos números e descobre a história de cada quadro</h1>
+</div><template class="pag-b"></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+    
+<div class="pag-a" style="display:contents">
+    <div class="tres so-b">
+      <div><i>✅</i><span><b>Chega no seu e-mail na hora</b></span></div>
+      <div><i>✅</i><span><b>Imprime em casa quantas vezes quiser</b></span></div>
+      <div><i>✅</i><span><b>Para crianças de 4 a 10 anos</b></span></div>
+    </div>
+</div><template class="pag-b"></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+    <div class="preco" style="justify-content:center;margin-top:10px"><s style="color:#9aa0ad;font-weight:700">R$ 97</s><span>a partir de</span><b>R$ 34,00</b><span class="tag">CONDIÇÃO ESPECIAL</span></div>
+    <div class="depois" style="text-align:center">Pagamento único</div>
+    <a class="botao" href="https://pay.cakto.com.br/38dbhcc">Quero as 100 obras-primas + 7 bônus 👉</a>
+    
+<div class="pag-a" style="display:contents">
+    <a class="ver100 ver100-solto so-b" href="#as100">👀 Ver as 100 páginas antes de comprar</a>
+</div><template class="pag-b">    <a class="ver100 ver100-novo" href="#as100">👀 Ver as páginas antes de comprar</a></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+<div class="pag-a" style="display:contents">
+    <div class="tres so-a">
+      <div><i>✅</i><span><b>Chega no seu e-mail na hora</b></span></div>
+      <div><i>✅</i><span><b>Imprime em casa quantas vezes quiser</b></span></div>
+      <div><i>✅</i><span><b>Para crianças de 4 a 10 anos</b></span></div>
+      <a class="ver100" href="#as100">👀 Ver as 100 páginas antes de comprar</a>
+    </div>
+</div><template class="pag-b"></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+    <div class="barra"><i></i></div>
+    <div class="relogio">⏳ A condição especial termina em <b class="conta">--</b></div>
+    <div class="seguro">🔒 Pagamento seguro · Garantia de 7 dias</div>
+    <div class="quatro">
+      <div><i>🖨️</i><b>Imprima em casa</b><small>PDF na hora. Imprime quantas vezes quiser.</small></div>
+      <div><i>🖍️</i><b>Pinte pelos números</b><small>Cada número é uma cor: a criança pinta sozinha.</small></div>
+      <div><i>📖</i><b>Descubra a história</b><small>Quadro original, retrato do artista e 3 curiosidades.</small></div>
+      <div><i>🌎</i><b>Obras do mundo e do Brasil</b><small>Leonardo, Van Gogh, Hokusai, Almeida Júnior…</small></div>
+    </div>
+  </section>
+
+  
+<div class="pag-a" style="display:contents">
+  <section style="padding-top:0">
+    <h2 class="t2" style="font-size:23px;margin-bottom:12px">Veja por dentro 👇</h2>
+    <p class="dica-zoom">👆 Toque numa obra para ver de perto</p>
+    <div class="esteira"><div class="trilho">
+      <img loading="lazy" src="img/trilho/02-mona-lisa.jpg" data-grande="img/paginas/02-mona-lisa.jpg" alt="Mona Lisa">
+      <img loading="lazy" src="img/trilho/01-noite-estrelada.jpg" data-grande="img/paginas/01-noite-estrelada.jpg" alt="A Noite Estrelada">
+      <img loading="lazy" src="img/trilho/04-girassois.jpg" data-grande="img/paginas/04-girassois.jpg" alt="Os Girassóis">
+      <img loading="lazy" src="img/trilho/06-caipira-picando-fumo.jpg" data-grande="img/paginas/06-caipira-picando-fumo.jpg" alt="Caipira Picando Fumo">
+      <img loading="lazy" src="img/trilho/03-grande-onda.jpg" data-grande="img/paginas/03-grande-onda.jpg" alt="A Grande Onda">
+      <img loading="lazy" src="img/trilho/07-frutas-do-brasil.jpg" data-grande="img/paginas/07-frutas-do-brasil.jpg" alt="Frutas de Eckhout">
+      <img loading="lazy" src="img/trilho/09-independencia-ou-morte.jpg" data-grande="img/paginas/09-independencia-ou-morte.jpg" alt="Independência ou Morte">
+      <img loading="lazy" src="img/trilho/05-ponte-japonesa.jpg" data-grande="img/paginas/05-ponte-japonesa.jpg" alt="A Ponte Japonesa">
+      <img loading="lazy" src="img/trilho/10-floresta-virgem.jpg" data-grande="img/paginas/10-floresta-virgem.jpg" alt="Floresta Virgem">
+      <img loading="lazy" src="img/trilho/08-paisagem-de-pernambuco.jpg" data-grande="img/paginas/08-paisagem-de-pernambuco.jpg" alt="Paisagem de Pernambuco">
+    </div></div>
+    <p class="legenda">Do lado de cada desenho: o quadro de verdade, a paleta numerada e a história da obra.</p>
+  </section>
+</div><template class="pag-b">  <section class="dentro" id="dentro">
+    <h2 class="t2">Veja por dentro 👇</h2>
+    <div class="folhas" id="folhas"><div class="fita"><div class="card folha des"><img src="img/pb/dentro/02-mona-lisa.webp" data-grande="img/paginas/02-mona-lisa.jpg" alt="Mona Lisa"></div><div class="card folha his"><img src="img/pb/dentro/02-mona-lisa.webp" data-grande="img/paginas/02-mona-lisa.jpg" alt="Mona Lisa"></div><div class="card folha des"><img src="img/pb/dentro/01-noite-estrelada.webp" data-grande="img/paginas/01-noite-estrelada.jpg" alt="A Noite Estrelada" loading=lazy></div><div class="card folha his"><img src="img/pb/dentro/01-noite-estrelada.webp" data-grande="img/paginas/01-noite-estrelada.jpg" alt="A Noite Estrelada" loading=lazy></div><div class="card folha des"><img src="img/pb/dentro/04-girassois.webp" data-grande="img/paginas/04-girassois.jpg" alt="Os Girassóis" loading=lazy></div><div class="card folha his"><img src="img/pb/dentro/04-girassois.webp" data-grande="img/paginas/04-girassois.jpg" alt="Os Girassóis" loading=lazy></div><div class="card folha des"><img src="img/pb/dentro/06-caipira-picando-fumo.webp" data-grande="img/paginas/06-caipira-picando-fumo.jpg" alt="Caipira Picando Fumo" loading=lazy></div><div class="card folha his"><img src="img/pb/dentro/06-caipira-picando-fumo.webp" data-grande="img/paginas/06-caipira-picando-fumo.jpg" alt="Caipira Picando Fumo" loading=lazy></div><div class="card folha des"><img src="img/pb/dentro/03-grande-onda.webp" data-grande="img/paginas/03-grande-onda.jpg" alt="A Grande Onda" loading=lazy></div><div class="card folha his"><img src="img/pb/dentro/03-grande-onda.webp" data-grande="img/paginas/03-grande-onda.jpg" alt="A Grande Onda" loading=lazy></div><div class="card folha des"><img src="img/pb/dentro/07-frutas-do-brasil.webp" data-grande="img/paginas/07-frutas-do-brasil.jpg" alt="Frutas de Eckhout" loading=lazy></div><div class="card folha his"><img src="img/pb/dentro/07-frutas-do-brasil.webp" data-grande="img/paginas/07-frutas-do-brasil.jpg" alt="Frutas de Eckhout" loading=lazy></div><div class="card folha des"><img src="img/pb/dentro/09-independencia-ou-morte.webp" data-grande="img/paginas/09-independencia-ou-morte.jpg" alt="Independência ou Morte" loading=lazy></div><div class="card folha his"><img src="img/pb/dentro/09-independencia-ou-morte.webp" data-grande="img/paginas/09-independencia-ou-morte.jpg" alt="Independência ou Morte" loading=lazy></div><div class="card folha des"><img src="img/pb/dentro/05-ponte-japonesa.webp" data-grande="img/paginas/05-ponte-japonesa.jpg" alt="A Ponte Japonesa" loading=lazy></div><div class="card folha his"><img src="img/pb/dentro/05-ponte-japonesa.webp" data-grande="img/paginas/05-ponte-japonesa.jpg" alt="A Ponte Japonesa" loading=lazy></div><div class="card folha des"><img src="img/pb/dentro/10-floresta-virgem.webp" data-grande="img/paginas/10-floresta-virgem.jpg" alt="Floresta Virgem" loading=lazy></div><div class="card folha his"><img src="img/pb/dentro/10-floresta-virgem.webp" data-grande="img/paginas/10-floresta-virgem.jpg" alt="Floresta Virgem" loading=lazy></div><div class="card folha des"><img src="img/pb/dentro/08-paisagem-de-pernambuco.webp" data-grande="img/paginas/08-paisagem-de-pernambuco.jpg" alt="Paisagem de Pernambuco" loading=lazy></div><div class="card folha his"><img src="img/pb/dentro/08-paisagem-de-pernambuco.webp" data-grande="img/paginas/08-paisagem-de-pernambuco.jpg" alt="Paisagem de Pernambuco" loading=lazy></div></div></div>
+    <p class="legenda">Cada obra vem com o desenho numerado e, ao lado, o quadro de verdade, as cores e a história.</p>
+    <p class="dica-zoom">👆 Toque na página para ver de perto</p>
+  </section></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+
+  
+  <section>
+    <h2 class="t2">Quem comprou, <em>aprovou</em></h2>
+    <p class="sub">Mães, professoras e famílias que já estão pintando</p>
+    
+    <div class="depo-destaque">
+      <p class="frase">“Parece apenas uma brincadeira de colorir mas vai muito além disso.”</p>
+      <div class="v-anna" id="v-anna"><img src="img/depo-anna.webp" alt="Pasta vermelha com a etiqueta Pequeno Museu escrita à mão pela criança" loading="lazy" width="540" height="672"><video playsinline muted preload="none" width="540" height="672" data-src="img/depo-anna.mp4" aria-label="Vídeo da cliente: a criança mostra as obras que pintou e diz o nome de cada pintor"></video><button type="button">🔊 Toque para ouvir</button></div>
+      <div class="texto">
+        <p>“O Pequeno Museu é um material excelente. Uma oportunidade de apresentar a Arte para crianças de forma simples e participativa. (...)</p>
+        <p>Temos conversado sobre os artistas e isso tem despertado o interesse das crianças, aguçando o olhar e criando conexão com essa linguagem de expressão tão importante que é a Arte.”</p>
+      </div>
+      <div class="quem">Anna · mãe<small>Vídeo do story e mensagem da cliente no Instagram, publicados com autorização</small></div>
+    </div>
+    
+    <div class="depo-destaque">
+      <p class="frase">“Confesso que fiquei desconfiada, mas minutos depois o material já estava no meu WhatsApp e e-mail.”</p>
+      <img src="img/depo-vanessa.jpg" alt="Foto da cliente: Grande Onda, Girassóis, Mona Lisa e Noite Estrelada pintadas" loading="lazy" width="640" height="802">
+      <div class="texto">
+        <p>“Após ver uma divulgação no Instagram, arrisquei e comprei o Kit Pequeno Museu com 100 atividades.</p>
+        <p>Confesso que fiquei desconfiada, mas minutos depois o material já estava disponível no meu WhatsApp e email. Amei 😍😍😍 Sou professora do Ensino Fundamental I, em Brasília-DF, e com certeza esse material vai me ajudar.</p>
+        <p>Além disso, meu filho é autista nível I de suporte, e ter a legenda com as cores sugeridas, orientando a pintura ajudou demais. Os desenhos são releituras e ficaram incríveis.</p>
+        <p>Parabéns pela ideia e qualidade do trabalho. É realmente conhecer grandes artistas brincando.”</p>
+      </div>
+      <div class="quem">Vanessa · professora em Brasília-DF<small>Comentário real no Instagram @pequenomuseu.online, publicado com autorização</small></div>
+    </div>
+    <div class="depos">
+      <img src="img/depo-1.jpg" alt="Comentário de cliente: Acabei de comprar e já recebi. Amei o material. Parabéns. Sou professora do Fundamental I." loading="lazy" width="1170" height="228">
+      <img src="img/depo-2.jpg" alt="Comentário de cliente: Comprei... amei" loading="lazy" width="1170" height="118">
+      <img src="img/depo-3.jpg" alt="Comentário de cliente: meu irmão adorou, muito bom" loading="lazy" width="1170" height="132">
+    </div>
+    <div class="depo-fonte">Prints de comentários reais no Instagram @pequenomuseu.online</div>
+  </section>
+
+  
+  <section style="padding-top:6px">
+    <h2 class="t2" style="font-size:24px">Como funciona</h2>
+    <div class="passos">
+      <div class="passo"><div class="n">💳<small>PASSO 1</small></div><div><b>Você compra</b><p>Pagamento único, por Pix ou cartão, com garantia de 7 dias.</p></div></div>
+      <div class="passo"><div class="n">📩<small>PASSO 2</small></div><div><b>Chega na hora no seu e-mail</b><p>O PDF com as 100 obras e os 7 bônus, pronto para baixar.</p></div></div>
+      <div class="passo"><div class="n">🖨️<small>PASSO 3</small></div><div><b>Imprime e pinta pelos números</b><p>Em casa ou na papelaria, quantas vezes quiser. Cada número é uma cor.</p></div></div>
+    </div>
+  </section>
+
+
+  
+<section class="creme" id="as100"><div class="obra-card"><h3>A Noite Estrelada</h3><small>Vincent van Gogh</small><div class="obra-par"><img src="img/obra-noite-pb.jpg" alt="A Noite Estrelada para colorir" loading="lazy"><span class="seta">→</span><img src="img/obra-noite-cor.jpg" alt="A Noite Estrelada pintada" loading="lazy"></div><div class="obra-rot"><span>Você imprime</span><span></span><b>Ele pinta</b></div></div><div class="obra-card"><h3>Mona Lisa</h3><small>Leonardo da Vinci</small><div class="obra-par"><img src="img/obra-mona-pb.jpg" alt="Mona Lisa para colorir" loading="lazy"><span class="seta">→</span><img src="img/obra-mona-cor.jpg" alt="Mona Lisa pintada" loading="lazy"></div><div class="obra-rot"><span>Você imprime</span><span></span><b>Ele pinta</b></div></div><div class="obra-card"><h3>A Vaca Amarela</h3><small>Franz Marc</small><div class="obra-par"><img src="img/obra-vaca-pb.jpg" alt="A Vaca Amarela para colorir" loading="lazy"><span class="seta">→</span><img src="img/obra-vaca-cor.jpg" alt="A Vaca Amarela pintada" loading="lazy"></div><div class="obra-rot"><span>Você imprime</span><span></span><b>Ele pinta</b></div></div><div class="obra-card"><h3>Independência ou Morte!</h3><small>Pedro Américo</small><div class="obra-par"><img src="img/obra-indep-pb.jpg" alt="Independência ou Morte! para colorir" loading="lazy"><span class="seta">→</span><img src="img/obra-indep-cor.jpg" alt="Independência ou Morte! pintada" loading="lazy"></div><div class="obra-rot"><span>Você imprime</span><span></span><b>Ele pinta</b></div></div><p style="text-align:center;margin:16px 0 0"><a href="#as100" style="color:var(--marinho);font-weight:700">Ver as 100 páginas</a></p><a class="botao" href="https://pay.cakto.com.br/38dbhcc" style="margin-top:12px">Quero as 100 obras-primas 👉</a></section>
+
+  
+<div class="pag-a" style="display:contents">
+  <section>
+    <h2 class="t2">Descubra a história da arte em família, mesmo <em>sem ser artista</em></h2>
+    <div class="carro foto" data-carro>
+      <button class="seta esq" aria-label="Anterior">‹</button>
+      <div class="vagao">
+        <div class="card"><img loading="lazy" src="img/descubra-1.jpg?v=2811" alt="Criança mostrando os Girassóis pintados"></div>
+        <div class="card"><img loading="lazy" src="img/gabaritos/03-grande-onda-gabarito.jpg" alt="A Grande Onda pintada"></div>
+        <div class="card"><img loading="lazy" src="img/descubra-2.jpg?v=2811" alt="Criança mostrando a Grande Onda pintada"></div>
+        <div class="card"><img loading="lazy" src="img/gabaritos/06-caipira-picando-fumo-gabarito.jpg" alt="Caipira Picando Fumo pintado"></div>
+        <div class="card"><img loading="lazy" src="img/descubra-3.jpg?v=2811" alt="Criança mostrando a Mona Lisa pintada"></div>
+        <div class="card"><img loading="lazy" src="img/gabaritos/07-frutas-do-brasil-gabarito.jpg" alt="Frutas de Eckhout pintadas"></div>
+      </div>
+      <button class="seta dir" aria-label="Próximo">›</button>
+    </div>
+    <div class="ilustr">Imagens ilustrativas</div>
+  </section>
+</div><template class="pag-b"></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+
+  
+<div class="pag-a" style="display:contents">
+  <section class="creme">
+    <h2 class="t2">Uma obra-prima para cada tarde!</h2>
+    <img loading="lazy" class="capa" src="img/capa.jpg" alt="Capa do Pequeno Museu">
+    <p class="sub" style="color:var(--tinta)">Descubra um mundo de criatividade com 100 obras-primas de grandes artistas do mundo e do Brasil.</p>
+    <p class="sub" style="color:var(--tinta)">Cada página traz o desenho para colorir, o quadro original, o retrato do artista e três curiosidades: a criança aprende pintando.</p>
+    <ul class="icones">
+      <li><span>🔢</span><div>Colorir por números, página por página</div></li>
+      <li><span>📖</span><div>Histórias curtas para ler junto</div></li>
+      <li><span>📵</span><div>Tardes sem tela, com uma simples folha A4</div></li>
+    </ul>
+  </section>
+</div><template class="pag-b"></template><script>(function(){var s=document.currentScript,t=s.previousElementSibling,a=t.previousElementSibling;if(window.__abPagina==='B'){a.parentNode.replaceChild(t.content.cloneNode(true),a)}else{while(a.firstChild)a.parentNode.insertBefore(a.firstChild,a);a.parentNode.removeChild(a)}t.parentNode.removeChild(t);s.parentNode.removeChild(s)})();</script>
+
+  
+<section><h2 class="t2 bonus-tit">7 bônus de presente</h2><p class="sub">Em todo pedido feito hoje</p>
+<div class="bonus-grande"><img src="img/bonus-1.jpg" alt="7 Dias de Pequeno Artista" loading="lazy"><div class="tx"><span class="nb">Bônus 1</span><h3>7 Dias de Pequeno Artista</h3><p>7 dias, uma obra e uma missão por dia</p><div class="val"><s>R$ 37</s> <b>GRÁTIS</b></div></div></div>
+<div class="grade7"><div class="bn"><img src="img/bonus-2.jpg" alt="Caça aos Detalhes" loading="lazy"><div class="tx"><span class="nb">Bônus 2</span><h3>Caça aos Detalhes</h3><p>30 missões de observação</p><div class="val"><s>R$ 37</s> <b>GRÁTIS</b></div></div></div><div class="bn"><img src="img/bonus-3.jpg" alt="Minha Primeira Exposição" loading="lazy"><div class="tx"><span class="nb">Bônus 3</span><h3>Minha Primeira Exposição</h3><p>Convite, plaquinhas e diploma</p><div class="val"><s>R$ 27</s> <b>GRÁTIS</b></div></div></div><div class="bn"><img src="img/bonus-4.jpg" alt="Um Artista por Semana" loading="lazy"><div class="tx"><span class="nb">Bônus 4</span><h3>Um Artista por Semana</h3><p>52 semanas já planejadas</p><div class="val"><s>R$ 27</s> <b>GRÁTIS</b></div></div></div><div class="bn"><img src="img/bonus-5.jpg" alt="Quebra-cabeça das Obras" loading="lazy"><div class="tx"><span class="nb">Bônus 5</span><h3>Quebra-cabeça das Obras</h3><p>10 quadros para montar</p><div class="val"><s>R$ 27</s> <b>GRÁTIS</b></div></div></div><div class="bn"><img src="img/bonus-6.jpg" alt="Medalhas do Pequeno Artista" loading="lazy"><div class="tx"><span class="nb">Bônus 6</span><h3>Medalhas do Pequeno Artista</h3><p>10 conquistas com fita</p><div class="val"><s>R$ 19</s> <b>GRÁTIS</b></div></div></div><div class="bn"><img src="img/bonus-7.jpg" alt="Boina de Pintor de Papel" loading="lazy"><div class="tx"><span class="nb">Bônus 7</span><h3>Boina de Pintor de Papel</h3><p>Para recortar, montar e usar</p><div class="val"><s>R$ 19</s> <b>GRÁTIS</b></div></div></div></div><p class="soma7">Os 7 juntos: <s>R$ 193</s> grátis hoje</p></section>
+
+  
+
+  
+  <section class="creme" id="a-oferta">
+    <div class="sobre">A OFERTA</div>
+    <h2 class="t2 cab-of">Tudo o que você <span style="white-space:nowrap">acabou de ver,</span> <em>em um único pagamento.</em></h2>
+    <div class="sobre" style="margin-top:12px">TUDO O QUE VEM NO PACOTE</div>
+    <div class="rolar-aviso">👇 Role para ver tudo o que vem e o preço de hoje</div>
+    <div class="plano-basico">
+      <h3>Pacote Básico</h3>
+      <ul><li>✅ As 100 obras-primas para colorir</li><li>✅ A história de cada obra</li><li>✅ Impressão ilimitada</li><li>✅ Garantia de 7 dias</li></ul>
+      <span class="plano-preco">R$ 37</span>
+      <p style="margin:0 0 12px;font-size:13px">Sem os 7 bônus · pagamento único</p>
+      <button type="button" class="abre-roleta">Escolher o Básico</button>
+    </div>
+    <span class="selo-melhor">⭐ MAIS ESCOLHIDA</span>
+<div id="oferta" class="caixa-tudo" style="margin-top:16px"><h3>Museu Completo</h3><div class="entrega">ACESSO IMEDIATO · CHEGA NO SEU E-MAIL</div>
+<img class="pacote" src="img/poster-topo.jpg" alt="100 obras-primas + 7 bônus">
+<p style="text-align:center;font-weight:800">100 obras-primas para pintar e colorir<br>+ 7 bônus grátis</p>
+<div class="vip"><h4>🎟️ INGRESSO VIP DO MUSEU</h4><small>EXCLUSIVO PARA QUEM LEVA O MUSEU COMPLETO</small><div class="grade"><div class="item"><img src="img/familia-1.jpg" alt="Pinte Junto" loading="lazy"><div><b>Pinte Junto</b><p>As mesmas obras em versão adulta, para pintar ao lado dele</p><s>R$ 37</s> <span class="inc">INCLUSO</span></div></div><div class="item"><img src="img/passaporte-pequeno-artista.jpg" alt="Passaporte do Artista" loading="lazy"><div><b>Passaporte do Artista</b><p>Um carimbo a cada obra pintada. Ele vai querer completar</p><s>R$ 27</s> <span class="inc">INCLUSO</span></div></div><div class="item"><img src="img/bonus-3.jpg" alt="Presente personalizado" loading="lazy"><div><b>Presente personalizado</b><p>Seu filho dentro de 5 obras famosas, com o rosto dele, em um certificado com o nome</p><s>R$ 37</s> <span class="inc">INCLUSO</span></div></div><div class="item"><img src="img/capa.jpg" alt="Meu Livro do Museu" loading="lazy"><div><b>Meu Livro do Museu</b><p>As 100 obras viram um livro de verdade, com o nome dele na capa</p><s>R$ 27</s> <span class="inc">INCLUSO</span></div></div></div>
+<p style="text-align:center">Todos esses extras, comprados separados, custam <s>R$ 128</s>. Levando o Museu Completo, vão de graça.</p></div>
+<div class="hoje"><small>De <s>R$ 97</s> por</small><b>R$ 67</b><div class="de">Pagamento único</div></div>
+<a class="botao" href="https://pay.cakto.com.br/38dbhcc">Quero o Museu Completo 👉</a>
+<div class="seguro">🛡️ Garantia de 7 dias · Impressão ilimitada</div>
+<div class="aviso-digital">📩 Produto digital: você recebe o PDF no e-mail e imprime em casa. Nada vai pelo correio.</div></div></section>
+
+  
+  <section>
+    <h2 class="t2">O que estão dizendo <em>do Pequeno Museu</em></h2>
+    <p class="sub">Comentários de quem já comprou</p>
+    <div class="depos">
+      <img src="img/depo-1.jpg" alt="Comentário de cliente: Acabei de comprar e já recebi. Amei o material. Parabéns. Sou professora do Fundamental I." loading="lazy" width="1170" height="228">
+      <img src="img/depo-2.jpg" alt="Comentário de cliente: Comprei... amei" loading="lazy" width="1170" height="118">
+      <img src="img/depo-3.jpg" alt="Comentário de cliente: meu irmão adorou, muito bom" loading="lazy" width="1170" height="132">
+    </div>
+    <div class="depo-fonte">Prints de comentários reais no Instagram @pequenomuseu.online</div>
+  </section>
+
+  
+  <section >
+    <h2 class="t2">Para as famílias que querem trocar <em>a tela</em> por <em>obras-primas</em></h2>
+    <div class="carro" data-carro>
+      <button class="seta esq" aria-label="Anterior">‹</button>
+      <div class="vagao">
+        <div class="card"><img src="img/familia-1.jpg" alt=""><p><b>Depois do jantar</b>Pai e filha pintam uma obra por noite. E no fim ela quer saber quem pintou.</p></div>
+        <div class="card"><img src="img/familia-2.jpg" alt=""><p><b>Quando os netos chegam</b>A atividade já está pronta na gaveta. E a vovó vira guia do museu.</p></div>
+        <div class="card"><img src="img/familia-3.jpg" alt=""><p><b>Na sala de aula</b>Uma página, a turma inteira: cada criança com o seu Van Gogh.</p></div>
+        <div class="card"><img src="img/familia-4.jpg" alt=""><p><b>Irmãos na mesma mesa</b>O de 4 e o de 9 anos, cada um com a sua obra, sem briga pelo mesmo caderno.</p></div>
+        <div class="card"><img src="img/familia-5.jpg" alt=""><p><b>Dia de chuva</b>Sem passeio? Imprime uma página e a tarde vira ateliê.</p></div>
+      </div>
+      <button class="seta dir" aria-label="Próximo">›</button>
+    </div>
+    <div class="ilustr">Imagens ilustrativas</div>
+    
+    <a class="botao" href="https://pay.cakto.com.br/38dbhcc" style="margin-top:20px">Quero as 100 obras-primas + 7 bônus 👉</a>
+  </section>
+
+  
+  <section id="avaliacoes" hidden>
+    <h2 class="t2" style="text-align:left">Avaliações de clientes</h2>
+    <div class="nota"><b data-media></b><div><span class="estrelas" data-estrelas></span> <span data-total></span></div></div>
+    <div class="barras" data-barras></div>
+    <h3 style="font-size:16px;margin-top:16px" data-titulo-fotos>Fotos dos clientes</h3>
+    <div class="fotos-cli" data-fotos></div>
+    <div class="avs" data-lista></div>
+  </section>
+
+  
+  <section>
+    <h2 class="t2" style="text-transform:uppercase;font-size:22px">Perguntas frequentes</h2>
+    <details><summary>Como eu recebo o material?</summary><p>Logo depois do pagamento, chega no seu e-mail o link para baixar o PDF. Não tem envio pelo correio: você imprime em casa ou na papelaria.</p></details>
+    <details><summary>Posso imprimir as páginas mais de uma vez?</summary><p>Pode, quantas vezes quiser. Errou, rasgou, o irmão também quer? Imprime de novo.</p></details>
+    <details><summary>Para qual idade é?</summary><p>De 4 a 10 anos. Os pequenos pintam pelos números; os maiores leem as histórias sozinhos e fazem as missões.</p></details>
+    <details><summary>É uma compra única?</summary><p>Sim. Você paga uma vez e o material é seu. Sem mensalidade.</p></details>
+    <details><summary>O pagamento é seguro?</summary><p>Sim. O pagamento é feito numa plataforma segura, por Pix ou cartão, e você tem 7 dias de garantia: se não gostar, devolvemos 100% do valor.</p></details>
+    <details><summary>Posso usar com a minha turma?</summary><p>Pode: imprima para os seus alunos quantas vezes precisar. Só não pode revender nem compartilhar o arquivo.</p></details>
+  </section>
+
+  <footer>
+    <p><b>Pequeno Museu</b> · Pequenos momentos para aprender, criar e se encantar.</p>
+    <p>Produto 100% digital. Nada é enviado pelo correio: você recebe os arquivos em PDF por e-mail logo depois do pagamento, para imprimir em casa ou ver no celular, tablet ou computador.</p>
+    <p>Todas as obras são de domínio público no Brasil. Imagens dos quadros originais: acervos abertos de museus e Wikimedia Commons. Fotos de cena: imagens ilustrativas.</p>
+    <p>Pequeno Museu · <a href="/cdn-cgi/l/email-protection#d5a6a0a5baa7a1b0fba5b0a4a0b0bbbab8a0a6b0a095b2b8b4bcb9fbb6bab8"><span class="__cf_email__" data-cfemail="205355504f5254450e50455155454e4f4d5553455560474d41494c0e434f4d">[email&#160;protected]</span></a> · <a href="privacidade.html">Política de privacidade</a> · <a href="termos.html">Termos de uso</a></p>
+    <p>Este site não faz parte do Facebook nem da Meta Platforms, Inc. FACEBOOK é marca registrada da Meta Platforms, Inc.</p>
+  </footer>
+</div>
+
+<div class="fixo barra-fixa"><div class="l1">⏳ Condição especial termina em <b class="conta-h">--:--:--</b></div><div class="l2"><div class="pr"><s>R$ 97</s><small style="display:block;color:#e9e3d3">a partir de</small><b>R$ 34,00</b></div><a href="https://pay.cakto.com.br/38dbhcc">VER AS OFERTAS</a></div></div>
+
+<div id="rl" role="dialog" aria-modal="true" aria-label="Roleta de desconto"><div id="rl-jan">
+<button type="button" class="rl-x" aria-label="Fechar">✕</button>
+<div id="rl-giro"><span class="rl-k">🎁 PRESENTE SURPRESA LIBERADO</span><h3>Gire a roleta antes de finalizar!</h3><p>Você ganhou <b>1 giro grátis</b> para tentar um desconto no <b>Pacote Completo + 7 bônus</b>.</p>
+<div class="rl-roda"><i></i><canvas width="560" height="560"></canvas><button type="button" class="rl-girar">GIRAR</button></div>
+<button type="button" class="rl-cta rl-girar">🎨 Girar a roleta agora</button></div>
+<div id="rl-premio" hidden><div style="font-size:38px">🎉🎨✨</div><span class="rl-k">PARABÉNS! VOCÊ TIROU O PRÊMIO MÁXIMO</span><h3>Completo + 7 bônus por R$ 47</h3><p>Só <b>R$ 10 a mais</b> que o Básico e você leva os <b>7 bônus</b>.</p>
+<p><s>De R$ 67</s><span class="plano-preco">R$ 47</span></p>
+<a class="rl-cta" href="https://pay.cakto.com.br/mrxd495">Quero o Completo por R$ 47 🎁</a>
+<a class="rl-nao" href="https://pay.cakto.com.br/38tnkem_1545067">Não, obrigado. Quero só o Básico de R$ 37</a></div>
+</div></div>
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Obra ampliada">
+  <div class="zc">
+    <div class="quadro"><img alt=""></div>
+    <div class="nome"></div>
+    <div class="arraste">👉 arraste para ver a história da obra</div>
+    <button type="button" class="fechar">✕ Fechar</button>
+  </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  
+  function fimHoje(){var b=new Date(Date.now()-3*3600000);return Date.UTC(b.getUTCFullYear(),b.getUTCMonth(),b.getUTCDate()+1)+3*3600000;}(function(){var b=new Date(Date.now()-3*3600000),p=function(n){return String(n).padStart(2,'0')},t=p(b.getUTCDate())+'/'+p(b.getUTCMonth()+1);document.querySelectorAll('.dia-hoje').forEach(function(e){e.textContent=t});})();
+  function tick(){
+    let s = Math.max(0, Math.floor((fimHoje() - Date.now()) / 1000));
+    const d = Math.floor(s / 86400); s %= 86400;
+    const h = String(Math.floor(s / 3600)).padStart(2, '0'); s %= 3600;
+    const m = String(Math.floor(s / 60)).padStart(2, '0'); const ss = String(s % 60).padStart(2, '0');
+    const txt = (d > 0 ? d + (d > 1 ? ' dias ' : ' dia ') : '') + h + ':' + m + ':' + ss;
+    document.querySelectorAll('.conta').forEach(e => e.textContent = txt);
+  }
+  tick(); setInterval(tick, 1000);
+  function tickH(){
+    let s = Math.max(0, Math.floor((fimHoje() - Date.now()) / 1000));
+    const p = n => String(n).padStart(2, '0');
+    const txt = p(Math.floor(s / 3600)) + ':' + p(Math.floor(s % 3600 / 60)) + ':' + p(s % 60);
+    document.querySelectorAll('.conta-h').forEach(e => e.textContent = txt);
+  }
+  tickH(); setInterval(tickH, 1000);
+  document.querySelectorAll('.esteira .trilho').forEach(t => { t.innerHTML += t.innerHTML; });
+  document.querySelectorAll('[data-carro]').forEach(c => {
+    const v = c.querySelector('.vagao');
+    const passo = () => v.querySelector('.card').getBoundingClientRect().width + 14;
+    c.querySelector('.esq').onclick = () => v.scrollBy({ left: -passo(), behavior: 'smooth' });
+    c.querySelector('.dir').onclick = () => v.scrollBy({ left: passo(), behavior: 'smooth' });
+  });
+  const AVALIACOES = [];
+  if (AVALIACOES.length) {
+    const s = document.getElementById('avaliacoes'); s.hidden = false;
+    const n = AVALIACOES.length, media = AVALIACOES.reduce((a, r) => a + r.estrelas, 0) / n;
+    s.querySelector('[data-media]').textContent = media.toFixed(1).replace('.', ',');
+    s.querySelector('[data-estrelas]').textContent = '★'.repeat(Math.round(media)) + '☆'.repeat(5 - Math.round(media));
+    s.querySelector('[data-total]').textContent = n + (n > 1 ? ' avaliações' : ' avaliação');
+    s.querySelector('[data-barras]').innerHTML = [5, 4, 3, 2, 1].map(k => {
+      const c = AVALIACOES.filter(r => r.estrelas === k).length;
+      return `<div>${k} ★<i><u style="width:${c / n * 100}%"></u></i>${c}</div>`;
+    }).join('');
+    const fotos = AVALIACOES.filter(r => r.foto);
+    if (fotos.length) s.querySelector('[data-fotos]').innerHTML = fotos.map(r => `<img src="${r.foto}" alt="">`).join('');
+    else s.querySelector('[data-titulo-fotos]').remove();
+    s.querySelector('[data-lista]').innerHTML = AVALIACOES.map(r => `<div class="av">${r.foto ? `<img src="${r.foto}" alt="">` : ''}<div><h4>${r.nome}${r.cidade ? ' · ' + r.cidade : ''}</h4><span class="estrelas">${'★'.repeat(r.estrelas)}${'☆'.repeat(5 - r.estrelas)}</span><p>${r.texto}</p></div></div>`).join('');
+  }
+  const fixo = document.querySelector('.fixo');
+  const botaoTopo = document.querySelector('section.produto a.botao');
+  const visiveis = new Set();
+  const atualizaFixo = () => {
+    const passou = !document.documentElement.classList.contains('topo-b') || !botaoTopo || botaoTopo.getBoundingClientRect().bottom < 0; // A: regra de sempre
+    fixo.classList.toggle('some', !passou || visiveis.size > 0);
+  };
+  const obs = new IntersectionObserver(es => {
+    es.forEach(e => e.isIntersecting ? visiveis.add(e.target) : visiveis.delete(e.target));
+    atualizaFixo();
+  });
+  document.querySelectorAll('.pagina .botao').forEach(b => obs.observe(b));
+  addEventListener('scroll', atualizaFixo, { passive: true });
+  atualizaFixo();
+  if (document.documentElement.classList.contains('ab-b')) {
+    const solta = () => { if (scrollY > innerHeight * 0.9) { document.documentElement.classList.remove('ab-b-antes'); removeEventListener('scroll', solta); } };
+    addEventListener('scroll', solta, { passive: true }); solta();
+  }
+</script>
+<script>
+
+(function(){try{var q=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','src','sck'],g={};
+try{g=JSON.parse(localStorage.getItem('pm_utm')||'{}')}catch(e){}
+k.forEach(function(n){if(q.get(n))g[n]=q.get(n)});try{localStorage.setItem('pm_utm',JSON.stringify(g))}catch(e){}
+document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(a){var u=new URL(a.href);Object.keys(g).forEach(function(n){if(!u.searchParams.get(n))u.searchParams.set(n,g[n])});a.href=u.toString()});}catch(e){}})();
+</script>
+<script>
+
+(function(){var vc=false;function v(){if(!vc&&window.fbq){vc=true;fbq('track','ViewContent',{content_name:'Pequeno Museu',value:67,currency:'BRL'})}}
+setTimeout(v,8000);addEventListener('scroll',function(){if(scrollY>innerHeight*1.5)v()},{passive:true});})();
+</script>
+<script>
+
+(function(){try{
+var ss={};try{ss=sessionStorage}catch(e){}
+var q=new URLSearchParams(location.search);
+if(q.get('teste')==='1')try{ss.pm_teste='1'}catch(e){}
+var teste=false;try{teste=ss.pm_teste==='1'}catch(e){}
+var sid;try{sid=ss.pm_sid}catch(e){}
+if(!sid||!/^[a-z0-9]{8,24}$/.test(sid)){sid=(Date.now().toString(36)+Math.random().toString(36).slice(2,10)).slice(0,20);try{ss.pm_sid=sid}catch(e){}}
+var vol=0;try{vol=localStorage.getItem('pm_vid')?1:0;if(!vol)localStorage.setItem('pm_vid',sid)}catch(e){}
+var g={};try{g=JSON.parse(localStorage.getItem('pm_utm')||'{}')}catch(e){}
+['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(n){if(q.get(n))g[n]=q.get(n)});
+var base={sid:sid,us:g.utm_source,um:g.utm_medium,uc:g.utm_content,ut:g.utm_term,ucamp:g.utm_campaign,fb:g.fbclid?1:0,vol:vol,wd:navigator.webdriver?1:0};
+var feito={};window.__funillog=[];
+function manda(e,det){if(feito[e])return;feito[e]=1;var o={};for(var k in base)if(base[k]!=null)o[k]=base[k];o.e=e;if(det)o.det=det;
+ window.__funillog.push(e+(det?'('+det+')':''));if(teste){try{console.log('[funil teste]',e,det||'')}catch(x){}return}
+ var b=JSON.stringify(o);try{if(navigator.sendBeacon&&navigator.sendBeacon('/ev',new Blob([b],{type:'text/plain'})))return}catch(x){}
+ try{fetch('/ev',{method:'POST',body:b,keepalive:true})}catch(x){}}
+manda('abriu');
+if(window.__abDobra)manda('ab_dobra',window.__abDobra); 
+if(window.__abPagina)manda('ab_pagina',window.__abPagina); 
+if(window.__abTopo)manda('ab_topo',window.__abTopo); 
+
+setTimeout(function(){manda('ficou8s')},8000);
+
+var alvo=[['.produto .preco','viu_preco'],['.caixa-tudo','viu_oferta']].map(function(a){return [document.querySelector(a[0]),a[1]]});
+function rolagem(){alvo.forEach(function(a){if(a[0]&&a[0].getBoundingClientRect().top<innerHeight*.6)manda(a[1])});
+ var h=document.documentElement.scrollHeight-innerHeight;if(h<=0)return;var p=scrollY/h;if(p>=.5)manda('rolou50');if(p>=.9)manda('rolou90')}
+addEventListener('scroll',rolagem,{passive:true});rolagem();
+var nomes=['topo','mosaico','caixa','familias','fixo','b6']; 
+document.querySelectorAll('a.ver100').forEach(function(a){a.addEventListener('click',function(e){var d=document.getElementById('todas');if(d)d.open=true;if(d&&d.classList.contains('t100'))e.preventDefault();manda('ver100')})}); 
+var links=document.querySelectorAll('a[href*="pay.cakto.com.br"]');
+links.forEach(function(a,i){try{var u=new URL(a.href);u.searchParams.set('sck',sid);a.href=u.toString()}catch(x){}
+ a.addEventListener('click',function(){manda('clicou',nomes[i]||('b'+i))},true)});
+}catch(e){}})();
+</script>
+<div class="seta-rolar" id="setaRolar">👇 Role para ver o pacote completo</div>
+<script>
+
+(function(){try{
+if(window.__abRola!=='B')return;
+var sec=document.getElementById('a-oferta'),caixa=document.getElementById('oferta'),seta=document.getElementById('setaRolar'),
+    barra=document.querySelector('.fixo.barra-fixa');
+if(!sec||!caixa)return;
+var ck=caixa.querySelector('a[href*="pay.cakto.com.br"]');
+if(!ck)return;
+var raf=0;
+function rolaSuave(alvo){
+  cancelAnimationFrame(raf);
+  var ini=scrollY,dist=alvo-ini,dur=Math.min(2400,Math.max(1200,Math.abs(dist)*0.35)),t0=null;
+  function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+  function passo(ts){if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/dur);
+    window.scrollTo(0,ini+dist*ease(p));if(p<1)raf=requestAnimationFrame(passo)}
+  raf=requestAnimationFrame(passo);
+}
+['touchstart','wheel'].forEach(function(ev){addEventListener(ev,function(){cancelAnimationFrame(raf)},{passive:true})});
+document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(a){
+  if(a===ck||a.getAttribute('data-nome')==='downsell'||(a.closest&&a.closest('#dw-jan,#rl-jan')))return;
+  var c=a.cloneNode(true);c.setAttribute('href','#a-oferta');c.classList.add('rola-oferta');
+  c.addEventListener('click',function(e){e.preventDefault();rolaSuave(sec.getBoundingClientRect().top+scrollY-8)});
+  a.parentNode.replaceChild(c,a);
+});
+var ckVisto=false;
+function atual(){
+  var r=sec.getBoundingClientRect(),c=ck.getBoundingClientRect(),vh=innerHeight;
+  var naOferta=r.top<vh*0.6&&r.bottom>0;
+  var ckNaTela=c.top<vh-40&&c.bottom>0;
+  if(ckNaTela)ckVisto=true;
+  var cta=document.querySelector('section.produto a.botao'),naDobra=!!cta&&cta.getBoundingClientRect().bottom>0;
+  if(barra)barra.classList.toggle('fora',naOferta||naDobra);
+  if(seta)seta.classList.toggle('on',naOferta&&!ckNaTela&&c.top>vh&&!ckVisto);
+}
+addEventListener('scroll',atual,{passive:true});addEventListener('resize',atual);atual();
+if(seta)seta.addEventListener('click',function(){window.scrollBy({top:innerHeight*0.7,behavior:'smooth'})});
+}catch(e){}})();
+</script>
+
+<script>
+(function(){
+  function iniciar(){
+    setTimeout(function(){
+      (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window,document,"clarity","script","zkyl2ejssa");
+      try{
+        var p=new URLSearchParams(location.search);
+        ["utm_content","utm_campaign","utm_source","utm_medium"].forEach(function(k){
+          var v=p.get(k); if(v) window.clarity("set",k,v.slice(0,200));
+        });
+      }catch(e){}
+    },3000);
+  }
+  if(document.readyState==="complete") iniciar(); else window.addEventListener("load",iniciar);
+})();
+</script>
+<script>
+(function(){
+  var z=document.getElementById('zoom'),zi=z.querySelector('img'),zn=z.querySelector('.nome'),zb=z.querySelector('.fechar'),zq=z.querySelector('.quadro');
+  var atual=null;
+  function abrir(i){atual=i;zi.src=i.currentSrc||i.src;var g=i.getAttribute('data-grande');if(g){var p=new Image();p.onload=function(){if(atual===i)zi.src=g};p.src=g}zi.alt=i.alt;zn.textContent=i.alt;z.classList.add('on');document.documentElement.classList.add('zoom-on');zq.scrollLeft=0;zb.focus({preventScroll:true})}
+  function fechar(){atual=null;z.classList.remove('on');document.documentElement.classList.remove('zoom-on')}
+  document.querySelectorAll('.esteira .trilho,.folhas,.prop').forEach(function(t){
+    t.addEventListener('click',function(e){var i=e.target.closest&&e.target.closest('img');if(i)abrir(i)});
+  });
+  zb.addEventListener('click',fechar);
+  z.addEventListener('click',function(e){if(e.target===z||e.target.classList.contains('zc'))fechar()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&z.classList.contains('on'))fechar()});
+})();
+</script>
+
+<style>
+#dw-veu{position:fixed;inset:0;background:rgba(20,24,33,.6);z-index:9998;display:none}
+#dw-jan{position:fixed;left:14px;right:14px;top:50%;transform:translateY(-50%);max-width:420px;margin:0 auto;background:var(--creme,#fbf3e2);border:3px solid var(--amarelo,#f6c431);border-radius:18px;padding:20px 18px 14px;max-height:calc(100vh - 28px);overflow-y:auto;box-sizing:border-box;box-shadow:0 12px 40px rgba(0,0,0,.3);text-align:center;z-index:9999;display:none;font-family:Nunito,system-ui,sans-serif;color:var(--tinta,#1f2a44);line-height:1.45}
+#dw-jan .dw-x{position:absolute;right:8px;top:4px;font-size:26px;color:var(--cinza,#5b6378);background:none;border:0;padding:6px 10px;cursor:pointer}
+#dw-jan .dw-k{display:inline-block;background:var(--vermelho,#e0403a);color:#fff;font-weight:800;font-size:11px;letter-spacing:.12em;padding:5px 12px;border-radius:20px}
+#dw-jan h2{font-family:'Baloo 2',Nunito,sans-serif;color:var(--marinho,#1e2f6b);font-size:25px;margin:12px 0 6px;line-height:1.15}
+#dw-jan .dw-sub{font-size:15.5px;margin:0 0 12px}
+#dw-jan .dw-capa{display:block;width:100%;max-width:260px;height:auto;margin:0 auto 8px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+#dw-jan .dw-preco{font-size:13px;color:var(--cinza,#5b6378)}#dw-jan .dw-preco b{display:block;font-family:'Baloo 2',Nunito,sans-serif;font-size:32px;color:var(--marinho,#1e2f6b);line-height:1.1}
+#dw-jan .dw-btn{display:block;background:var(--amarelo,#f6c431);color:var(--tinta,#1f2a44);font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:19px;padding:13px;border-radius:12px;margin:12px 0 8px;text-decoration:none;box-shadow:0 4px 0 var(--amarelo-esc,#d9a60f)}
+#dw-jan .dw-mini{font-size:12.5px;color:var(--cinza,#5b6378)}
+#dw-jan .dw-nao{display:inline-block;margin-top:10px;font-size:13.5px;color:var(--cinza,#5b6378);text-decoration:underline;background:none;border:0;cursor:pointer;font-family:inherit}
+</style>
+<div id="dw-veu"></div>
+<div id="dw-jan" role="dialog" aria-modal="true" aria-labelledby="dw-tit">
+<button class="dw-x" type="button" aria-label="Fechar">×</button>
+<span class="dw-k">ANTES DE VOCÊ IR</span>
+<h2 id="dw-tit">Comece pela Primeira Sala</h2>
+<p class="dw-sub">As <b>25 obras mais famosas</b> do Pequeno Museu (Noite Estrelada, Mona Lisa, Grande Onda…) para imprimir e colorir por números.</p>
+<img class="dw-capa" src="/img/primeira-sala-capa.jpg" alt="Primeira Sala do Museu: 25 obras famosas para colorir" width="600" height="424" loading="lazy">
+<div class="dw-preco">pagamento único<b>R$ 19,90</b></div>
+<a class="dw-btn" data-nome="downsell" href="https://checkout.wiven.com.br/checkout/cmxe7zvqe04hz01oc353nto2l?offer=7KQY7RR">Quero começar pela Primeira Sala</a>
+<div class="dw-mini">Pix ou cartão · PDF na hora no e-mail · garantia de 7 dias</div>
+<button class="dw-nao" type="button">Não, obrigado</button>
+</div>
+<script>
+(function(){try{
+return; /* oferta de saída desligada */
+if(!/^\/(index\.html|professor(\.html|\/)?|zap(\/|\/index\.html)?)?$/.test(location.pathname))return;
+var ss={},ls={};try{ss=sessionStorage}catch(e){}try{ls=localStorage}catch(e){}
+var q=new URLSearchParams(location.search);
+var forca=q.get('down')==='1';if(forca)try{ss.dw_forca='1'}catch(e){}
+forca=forca||ss.dw_forca==='1';
+function sid(){return ss.pm_sid||''}
+function teste(){return ss.pm_teste==='1'}
+function utm(){var g={};try{g=JSON.parse(ls.pm_utm||'{}')||{}}catch(x){}return g}
+function ev(e){var s=sid();if(!s)return;window.__funillog=window.__funillog||[];window.__funillog.push(e);
+ if(teste()){try{console.log('[downsell teste]',e)}catch(x){}return}
+ var g=utm();
+ var b=JSON.stringify({sid:s,e:e,us:g.utm_source,um:g.utm_medium,uc:g.utm_content,ut:g.utm_term,ucamp:g.utm_campaign,fb:g.fbclid?1:0,wd:navigator.webdriver?1:0});
+ try{if(navigator.sendBeacon&&navigator.sendBeacon('/ev',new Blob([b],{type:'text/plain'})))return}catch(x){}
+ try{fetch('/ev',{method:'POST',body:b,keepalive:true})}catch(x){}}
+
+function enfeita(){var a=document.querySelector('#dw-jan .dw-btn');try{var u=new URL(a.href),g=utm();
+ Object.keys(g).forEach(function(n){if(n!=='sck'&&g[n]&&!u.searchParams.get(n))u.searchParams.set(n,g[n])});
+ if(sid())u.searchParams.set('sck',sid());a.href=u.toString()}catch(x){}}
+
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.cakto.com.br"]');
+ if(a&&a.getAttribute('data-nome')!=='downsell')try{ss.dw_foi=String(Date.now())}catch(x){}},true);
+
+var rodando=false;
+
+function voltou(){if(rodando)return;var foi=+(ss.dw_foi||0);if(!foi)return;
+ if(!forca&&(ls.dw_visto||ss.dw_visto))return;var s=sid();if(!s)return;rodando=true;
+ var espera=Math.max(1000,6000-(Date.now()-foi));
+ setTimeout(function(){
+  fetch('/saida?sck='+encodeURIComponent(s),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+   rodando=false;if(!d||!d.mostrar){try{ss.dw_foi=''}catch(x){}return}
+   try{ls.dw_visto='1';ss.dw_visto='1';ss.dw_foi=''}catch(x){}  
+   var n=0;for(var i=0;i<s.length;i++)n=(n*31+s.charCodeAt(i))%1000003;
+   if(!forca&&n%2===1){ev('dw_controle');return}
+   enfeita();abre();ev('dw_viu')}).catch(function(){rodando=false})},espera)}
+function abre(){document.getElementById('dw-veu').style.display='block';document.getElementById('dw-jan').style.display='block'}
+function fecha(){document.getElementById('dw-veu').style.display='none';document.getElementById('dw-jan').style.display='none';ev('dw_fechou')}
+document.querySelector('#dw-jan .dw-x').addEventListener('click',fecha);
+document.querySelector('#dw-jan .dw-nao').addEventListener('click',fecha);
+document.getElementById('dw-veu').addEventListener('click',fecha);
+document.querySelector('#dw-jan .dw-btn').addEventListener('click',function(){enfeita();ev('dw_clicou')});
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')voltou()});
+addEventListener('pageshow',function(){voltou()});
+voltou();
+}catch(e){}})();
+</script>
+
+<script>
+(function(){if(window.__abPagina!=='B')return;var c=document.getElementById('folhas'),f=c&&c.querySelector('.fita');if(!f)return;
+ var n=f.children.length;[].slice.call(f.children).forEach(function(x){var y=x.cloneNode(true);y.setAttribute('aria-hidden','true');f.appendChild(y)});
+ var volta=0,x=0,ant=0,seg=false,ini=0,x0=0,andou=0,vista=false,V=42;
+ function mede(){volta=f.children[n].offsetLeft-f.children[0].offsetLeft}
+ function poe(){if(volta){x=((x%volta)+volta)%volta;f.style.transform='translate3d('+(-x)+'px,0,0)'}}
+ function anda(t){var d=Math.min(60,t-ant);ant=t;if(vista&&!seg&&!document.documentElement.classList.contains('zoom-on')){x+=V*d/1000;poe()}requestAnimationFrame(anda)}
+ mede();addEventListener('resize',function(){mede();poe()});
+ new IntersectionObserver(function(e){vista=e[0].isIntersecting}).observe(c);
+ c.addEventListener('pointerdown',function(e){seg=true;andou=0;ini=e.clientX;x0=x});
+ addEventListener('pointermove',function(e){if(!seg)return;andou=Math.max(andou,Math.abs(e.clientX-ini));x=x0-(e.clientX-ini);poe()});
+ ['pointerup','pointercancel'].forEach(function(k){addEventListener(k,function(){seg=false})});
+ c.addEventListener('click',function(e){if(andou>6){e.stopPropagation();e.preventDefault()}},true);
+ c.addEventListener('dragstart',function(e){e.preventDefault()});
+ requestAnimationFrame(anda)})();</script>
+<script>
+(function(){var d=document.getElementById('todas');if(!d||!d.classList.contains('t100'))return;var h=document.documentElement,m=d.querySelector('.m100');if(!m)return;
+function fecha(){d.open=false;h.classList.remove('m100-on')}
+d.addEventListener('toggle',function(){h.classList.toggle('m100-on',d.open)});
+m.addEventListener('click',function(e){if(e.target===m||(e.target.closest&&e.target.closest('.m100-x')))fecha()});
+var c=d.querySelector('.m100-comprar');if(c)c.addEventListener('click',function(){var a=document.querySelector('#as100 > a.botao');fecha();if(a)a.click()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open)fecha()})})();</script>
+<script>
+(function(){
+  var c=document.getElementById('v-anna');if(!c)return;
+  var v=c.querySelector('video'),b=c.querySelector('button'),som=false,parou=false,cn=navigator.connection;
+  function rotulo(){b.style.display='';b.textContent=!som?'🔊 Toque para ouvir':'▶ Continuar';if(som&&!v.paused)b.style.display='none'}
+  function toca(){if(!v.src)v.src=v.getAttribute('data-src');var p=v.play();if(p&&p.catch)p.catch(function(){})}
+  v.style.opacity=0;v.muted=true;
+  v.addEventListener('playing',function(){v.style.opacity=1;rotulo()});
+  v.addEventListener('pause',rotulo);
+  v.addEventListener('ended',function(){som=false;v.muted=true;parou=true;b.style.display='';b.textContent='🔊 Ver de novo'});
+  c.addEventListener('click',function(){
+    if(!som){som=true;parou=false;v.muted=false;if(v.src)try{v.currentTime=0}catch(x){}toca();rotulo()}
+    else if(v.paused){parou=false;toca()}else{parou=true;v.pause()}
+  });
+  if(!('IntersectionObserver' in window))return;
+  new IntersectionObserver(function(l){
+    var na=l[l.length-1].intersectionRatio>=.4;
+    if(na){if(!parou&&!(cn&&cn.saveData&&!som))toca()}else if(!v.paused)v.pause();
+  },{threshold:[0,.4]}).observe(c);
+})();
+</script>
+<script>
+['contextmenu','dragstart'].forEach(function(n){document.addEventListener(n,function(e){var t=e.target;if(t&&t.closest&&t.closest('img,video,.v-anna,#todas,.zoom'))e.preventDefault()},true)});
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"fc4b7945084546f3a45b450cf4a3065a","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script>
+(function(){
+var m=document.getElementById('rl'),c=m.querySelector('canvas'),x=c.getContext('2d'),gir=m.querySelectorAll('.rl-girar'),rodou=false;
+var s=[['COMPLETO R$ 47','#f6c431','#1e2f6b'],['5% OFF','#1e2f6b','#fff'],['BÔNUS SURPRESA','#e0403a','#fff'],['QUASE LÁ!','#fbf3e2','#1e2f6b'],['10% OFF','#2e7d4f','#fff'],['GIRE DE NOVO','#3f57a6','#fff']],a=Math.PI*2/s.length;
+function des(r){x.clearRect(0,0,560,560);s.forEach(function(g,i){var ini=r+i*a;x.beginPath();x.moveTo(280,280);x.arc(280,280,278,ini,ini+a);x.fillStyle=g[1];x.fill();x.strokeStyle='#fff';x.lineWidth=4;x.stroke();
+x.save();x.translate(280,280);x.rotate(ini+a/2);x.textAlign='right';x.fillStyle=g[2];x.font="800 19px Nunito,sans-serif";x.fillText(g[0],266,7);x.restore()})}
+des(0);
+function fecha(){m.classList.remove('on');document.body.style.overflow=''}
+document.querySelector('.abre-roleta').addEventListener('click',function(){m.classList.add('on');document.body.style.overflow='hidden';des(rodou?-Math.PI/2-a/2:0);if(window.fbq)fbq('trackCustom','AbriuRoleta')});
+m.querySelector('.rl-x').addEventListener('click',fecha);
+m.addEventListener('click',function(e){if(e.target===m)fecha()});
+gir.forEach(function(b){b.addEventListener('click',function(){if(rodou)return;rodou=true;gir.forEach(function(k){k.disabled=true});
+var fim=Math.PI*12+(Math.PI*1.5-a/2),t0=performance.now();
+(function anda(t){var p=Math.max(0,Math.min(1,(t-t0)/3800));des(fim*(1-Math.pow(1-p,4)));
+if(p<1)requestAnimationFrame(anda);else setTimeout(function(){document.getElementById('rl-giro').hidden=true;document.getElementById('rl-premio').hidden=false;if(window.fbq)fbq('trackCustom','GanhouRoleta')},600)})(t0)})});
+})();
+</script>
+</body>
+</html>
